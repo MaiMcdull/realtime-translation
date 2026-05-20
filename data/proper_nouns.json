@@ -1,0 +1,54 @@
+{
+  "_description": "Proper nouns and named entities with translations. Extend as needed.",
+  "universities": {
+    "Trường Đại học Sư phạm Thiểm Tây": {"zh": "陕西师范大学", "en": "Shaanxi Normal University"},
+    "Trường Đại học Công nghệ Hoa Nam": {"zh": "华南理工大学", "en": "South China University of Technology"},
+    "Đại học Quốc gia Hà Nội": {"zh": "河内国家大学", "en": "Vietnam National University Hanoi"},
+    "Đại học Quốc gia TP HCM": {"zh": "胡志明市国家大学", "en": "Vietnam National University HCMC"},
+    "Đại học Bách Khoa Hà Nội": {"zh": "河内理工大学", "en": "Hanoi University of Science and Technology"},
+    "Đại học Kinh tế Quốc dân": {"zh": "国民经济大学", "en": "National Economics University"},
+    "Đại học FPT": {"zh": "FPT大学", "en": "FPT University"},
+    "Đại học RMIT": {"zh": "RMIT大学", "en": "RMIT University"},
+    "Đại học Bắc Kinh": {"zh": "北京大学", "en": "Peking University"},
+    "Đại học Thanh Hoa": {"zh": "清华大学", "en": "Tsinghua University"}
+  },
+  "countries": {
+    "Việt Nam": {"zh": "越南", "en": "Vietnam"},
+    "Trung Quốc": {"zh": "中国", "en": "China"},
+    "Mỹ": {"zh": "美国", "en": "USA"},
+    "Nhật Bản": {"zh": "日本", "en": "Japan"},
+    "Hàn Quốc": {"zh": "韩国", "en": "South Korea"},
+    "Pháp": {"zh": "法国", "en": "France"},
+    "Đức": {"zh": "德国", "en": "Germany"},
+    "Anh": {"zh": "英国", "en": "UK"},
+    "Nga": {"zh": "俄罗斯", "en": "Russia"},
+    "Úc": {"zh": "澳大利亚", "en": "Australia"},
+    "Ấn Độ": {"zh": "印度", "en": "India"},
+    "Thái Lan": {"zh": "泰国", "en": "Thailand"},
+    "Singapore": {"zh": "新加坡", "en": "Singapore"},
+    "Malaysia": {"zh": "马来西亚", "en": "Malaysia"},
+    "Indonesia": {"zh": "印度尼西亚", "en": "Indonesia"},
+    "Philippines": {"zh": "菲律宾", "en": "Philippines"},
+    "Campuchia": {"zh": "柬埔寨", "en": "Cambodia"},
+    "Lào": {"zh": "老挝", "en": "Laos"},
+    "Myanmar": {"zh": "缅甸", "en": "Myanmar"}
+  },
+  "organizations": {
+    "ASEAN": {"zh": "东盟", "en": "ASEAN"},
+    "Liên Hợp Quốc": {"zh": "联合国", "en": "United Nations"},
+    "WHO": {"zh": "世界卫生组织", "en": "World Health Organization"},
+    "UNESCO": {"zh": "联合国教科文组织", "en": "UNESCO"},
+    "IMF": {"zh": "国际货币基金组织", "en": "International Monetary Fund"},
+    "WTO": {"zh": "世界贸易组织", "en": "World Trade Organization"},
+    "EU": {"zh": "欧盟", "en": "European Union"},
+    "APEC": {"zh": "亚太经合组织", "en": "APEC"},
+    "NATO": {"zh": "北约", "en": "NATO"},
+    "FIFA": {"zh": "国际足联", "en": "FIFA"},
+    "IOC": {"zh": "国际奥委会", "en": "International Olympic Committee"}
+  },
+  "people": {
+    "Hồ Chí Minh": {"zh": "胡志明", "en": "Ho Chi Minh"},
+    "Võ Nguyên Giáp": {"zh": "武元甲", "en": "Vo Nguyen Giap"},
+    "Nguyễn Phú Trọng": {"zh": "阮富仲", "en": "Nguyen Phu Trong"}
+  }
+}
